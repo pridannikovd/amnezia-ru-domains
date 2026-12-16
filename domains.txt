@@ -31,6 +31,7 @@
 126.100.in-addr.arpa
 127.100.in-addr.arpa
 127.in-addr.arpa
+1440.space
 16.172.in-addr.arpa
 168.192.in-addr.arpa
 17.172.in-addr.arpa
@@ -916,6 +917,7 @@ iguides.ru
 ilovesakura.ru
 iltumen.ru
 imgsmail.ru
+imob.is
 in-bank.ru
 inbox.ru
 informer.yandex.ru
