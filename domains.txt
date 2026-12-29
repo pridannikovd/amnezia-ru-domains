@@ -411,6 +411,7 @@ blanc.ru
 bm-bank.ru
 bmwbank.ru
 boc.ru
+bonuscake.ru
 book-catalog.ru
 book1917.live
 booking-tec.ru
@@ -707,6 +708,7 @@ esrt.website
 etna.ai
 etradebook.ru
 eurasiadaily.su
+eventtrace.ru
 evrasia.rest
 evrofinance.ru
 ewisdom.us.kg
@@ -1142,6 +1144,7 @@ lenta.tech
 lerna.ru
 letai.ru
 lexgarant.com
+li.ru
 lifestyle-tec.ru
 ligadobra.ru
 ligastavok-csr.ru
@@ -1149,6 +1152,7 @@ ligastavok.ru
 lipetsk.ru
 list.ru
 litres.ru
+liveinternet.ru
 local
 local.adguard.org
 localdomain
@@ -1192,6 +1196,8 @@ mcs.st
 mcx.ru
 mdr.ksn.kaspersky-labs.com
 medflex.ru
+mediametrics.ru
+mediascope.net
 mediumquality.ru
 medlock.ru
 medrocket.me
@@ -1613,6 +1619,7 @@ reg.com
 reg.ru
 regard.ru
 regionvideo.ru
+regprivate.ru
 reklama.mail.ru
 relap.mail.ru
 rencapbank.ru
@@ -2070,6 +2077,7 @@ tischenko.su
 tiwi.pro
 tkbbank.ru
 tmiaf.ru
+tns-counter.ru
 tochka-tech.com
 tochka.com
 tok.media
@@ -2289,6 +2297,7 @@ walderis.ru
 wallberis.ru
 warehouse.domains
 watchingthehawks.com
+wavesend.ru
 wb-bank.ru
 wb-basket.ru
 wb-cloud.ru
@@ -2481,6 +2490,9 @@ xray.mail.ru
 ya.cc
 ya.ru
 yadi.sk
+yadro.com
+yadro.ru
+yadrocom.ru
 yads.tech
 yaklass.ru
 yakutia.ru
